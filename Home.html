@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Repair Solutions - Quality Products</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><img src="Pics/Car-repair-Pro.png" alt="CarRepair Pro"> Car Repair Pro</div>
+            <div class="nav-links">
+                <a href="#products">Products</a>
+                <a href="#features">Features</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Premium Car Repair Products</h1>
+                <p>Get everything you need for professional vehicle maintenance</p>
+                <a href="#contact" class="cta-button">Order on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Our Products</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image"><img src="Pics/Engine-oil-4l-helix-ultra-sn-10w-30-high.avif" alt="Engine Oil SAE 10W-30"></div>
+                    <div class="product-info">
+                        <h3>Engine Oil SAE 10W-30</h3>
+                        <p>High-quality synthetic engine oil for optimal performance</p>
+                        <div class="product-price">P499.99</div>
+                        <button class="product-button" onclick="handleProductClick('Engine Oil SAE 10W-30')">Add to Order</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="Pics/Air-filter-set.webp" alt="Air Filter Kit"></div>
+                    <div class="product-info">
+                        <h3>Air Filter Kit</h3>
+                        <p>Replacement air filters for improved engine efficiency</p>
+                        <div class="product-price">P349.99</div>
+                        <button class="product-button" onclick="handleProductClick('Air Filter Kit')">Add to Order</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="Pics/Brake-pad-and-disc-kit_1.webp" alt="Brake Pads Set"></div>
+                    <div class="product-info">
+                        <h3>Brake Pads Set</h3>
+                        <p>Premium brake pads for safe and reliable stopping</p>
+                        <div class="product-price"> P399.99</div>
+                        <button class="product-button" onclick="handleProductClick('Brake Pads Set')">Add to Order</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="Pics/Spark-plugs.webp" alt="Spark Plugs (4-pack)"></div>
+                    <div class="product-info">
+                        <h3>Spark Plugs (4-pack)</h3>
+                        <p>OEM quality spark plugs for better ignition</p>
+                        <div class="product-price">P299.99</div>
+                        <button class="product-button" onclick="handleProductClick('Spark Plugs (4-pack)')">Add to Order</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="Pics/Battery 12v.jpg" alt="Battery 12V 100Ah"></div>
+                    <div class="product-info">
+                        <h3>Battery 12V 100Ah</h3>
+                        <p>Long-lasting automotive battery with warranty</p>
+                        <div class="product-price">P899.99</div>
+                        <button class="product-button" onclick="handleProductClick('Battery 12V 100Ah')">Add to Order</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="Pics/Transmission fluid synthetic.jpg" alt="Transmission Fluid"></div>
+                    <div class="product-info">
+                        <h3>Transmission Fluid</h3>
+                        <p>Smooth gear shifts and transmission protection</p>
+                        <div class="product-price">P349.99</div>
+                        <button class="product-button" onclick="handleProductClick('Transmission Fluid')">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Why Choose Us?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">✅</div>
+                    <h3>Quality Assured</h3>
+                    <p>All products are genuine and tested for reliability</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick shipping to your location with tracking</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💰</div>
+                    <h3>Best Prices</h3>
+                    <p>Competitive pricing with no hidden charges</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Warranty Support</h3>
+                    <p>Full warranty coverage on all products</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">👨‍💼</div>
+                    <h3>Expert Support</h3>
+                    <p>Dedicated support team ready to help you</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🌍</div>
+                    <h3>National Shipping</h3>
+                    <p>We ship to locations across the country</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <p>Ready to get started? Contact us via WhatsApp</p>
+            <a href="https://wa.me/1234567890?text=Hi%20I%20am%20interested%20in%20your%20car%20repair%20products" 
+               class="whatsapp-button" target="_blank">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-4.992 1.514 9.9 9.9 0 001.509 19.165h.004c2.386 0 4.632-.747 6.512-2.152l.307.179a9.888 9.888 0 002.168.366h.004c5.434 0 9.829-4.394 9.829-9.829 0-5.435-4.395-9.83-9.83-9.83z"/>
+                </svg>
+                <span>Chat on WhatsApp</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 CarRepair Pro. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
